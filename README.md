@@ -7,7 +7,7 @@
 Firmware for the cycling club tail light, hardware schematic revision 1:
 
 <p align="center">
-  <a href="circuit/schematic_v1.pdf"><img src="media/circuit2.jpg" width="100%" alt="Schematic"></a>
+  <a href="circuit/schematic_v2.pdf"><img src="media/circuit2.jpg" width="100%" alt="Schematic"></a>
 </p>
 
 This document has two parts:
