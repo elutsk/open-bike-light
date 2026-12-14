@@ -1,0 +1,9 @@
+(version 1)
+(rule no_via_in_smd_pad
+	(constraint disallow via)
+	(condition "A.Pad_Type == 'SMD'")
+)
+(rule testpoint_access
+	(constraint courtyard_clearance (min 1mm))
+	(condition "A.hasComponentClass('TESTPOINT')")
+)
